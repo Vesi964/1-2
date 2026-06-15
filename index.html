@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+    <style>
+        button{
+            border:none;
+            border-radius:8px;
+            cursor:pointer;
+        }
+    </style>
+    <head>
+        <body>
+            <h1>Fake Loading Screen</h1>
+            <div id = "container">
+                <div id = "bar"></div>
+
+            </div>
+            <button onclick="startLoading()">Start Loading
+
+                <script>
+                    function startLoading(){
+                        let bar = document.getElementById("bar");
+                        bar.style.width = "600px";
+                    }
+                </script>
+            </button>
+        </body>
+    </head>
+</html>
+
